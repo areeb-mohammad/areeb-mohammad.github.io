@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mauh96.github.io/sitemap.xml
+Sitemap: https://areeb-mohammad.github.io/sitemap.xml
