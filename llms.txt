@@ -1,0 +1,16 @@
+# Areeb Mohammad
+
+> Senior SDET and test automation technical lead in the West Midlands, UK. SC cleared. Builds Java Selenium and Playwright frameworks and AI agents that generate tests and triage failures.
+
+## Key facts
+- BSc in Computer Science, Aston University. ISTQB Foundation certified.
+- Works at Kainos Group plc as SDET Technical Lead on a Workday project.
+- Tools: Java, Selenium, Playwright, TestNG, Cucumber, Postman, SuperTest, Jest, AWS (including Bedrock), Azure DevOps, GitHub Copilot with MCP.
+- Built an AI agent on AWS Bedrock that turns developer stories into BDD scenarios and Zephyr test cases.
+- Built an AI agent that triages test failures and raises Jira bugs.
+- Open to roles across the UK and to relocating.
+
+## Links
+- Site: https://mauh96.github.io/
+- GitHub: https://github.com/MAUH96
+- Email: m.areeb96@hotmail.it
