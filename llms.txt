@@ -1,8 +1,9 @@
 # Areeb Mohammad
 
-> Senior SDET and test automation technical lead in the West Midlands, UK. Builds Java Selenium and Playwright frameworks and AI agents that generate tests and triage failures.
+> Senior SDET (Software Developer in Test) and QA test automation engineer in the West Midlands, UK. Builds Java Selenium and Playwright frameworks and AI agents that generate tests and triage failures.
 
 ## Key facts
+- Also known as: SDET, Software Developer in Test, Software Development Engineer in Test, QA automation engineer, test automation engineer.
 - BSc in Computer Science, Aston University. ISTQB Foundation certified.
 - Works at Kainos Group plc as SDET Technical Lead on a Workday project.
 - Tools: Java, Selenium, Playwright, TestNG, Cucumber, Postman, SuperTest, Jest, AWS (including Bedrock), Azure DevOps, GitHub Copilot with MCP.
